@@ -1,0 +1,15 @@
+# Ignore everything
+*
+
+# Except these duanju skill directories
+!.gitignore
+!.claude/
+!.claude/skills/
+!.claude/skills/duanju-outline-researcher/
+!.claude/skills/duanju-outline-researcher/**
+!.claude/skills/duanju-qa/
+!.claude/skills/duanju-qa/**
+!.claude/skills/duanju-studio/
+!.claude/skills/duanju-studio/**
+!.claude/skills/duanju-style-reference/
+!.claude/skills/duanju-style-reference/**
